@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context path="/ch12email">
+
+    <Resource name="jdbc/murach" auth="Container"
+              driverClassName="org.postgresql.Driver"
+              url="jdbc:postgresql://ep-wandering-star-bihvh8lg-pooler.c-5.ap-southeast-1.aws.neon.tech/email?sslmode=require&amp;channelBinding=require"
+              username="neondb_owner" password="npg_Swcj3kVt6Tmv"
+              maxTotal="100" maxIdle="30" maxWaitMillis="10000"
+              logAbandoned="true" removeAbandonedOnBorrow="true"
+              removeAbandonedTimeout="60" type="javax.sql.DataSource" />
+
+</Context>

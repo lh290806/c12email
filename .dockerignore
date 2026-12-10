@@ -1,0 +1,10 @@
+target/
+out/
+.idea/
+.smarttomcat/
+.git/
+.gitignore
+*.iml
+*.log
+.DS_Store
+render.yaml
